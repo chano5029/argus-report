@@ -741,7 +741,7 @@ code {
 
       <div class="value-grid">
         <div class="value-box"><div class="icon">&#9201;</div><div class="val">25분</div><div class="label">주간 2-3일 &rarr; 자동 완료</div></div>
-        <div class="value-box"><div class="icon">&#127758;</div><div class="val">6개 지역</div><div class="label">SEA / MENA / LATAM / India</div></div>
+        <div class="value-box"><div class="icon">&#127758;</div><div class="val">PC+모바일</div><div class="label">플랫폼 중립 · 6개 수집 지역</div></div>
         <div class="value-box"><div class="icon">&#128200;</div><div class="val">230+</div><div class="label">주간 시그널 수집</div></div>
         <div class="value-box"><div class="icon">&#128176;</div><div class="val">$11/월</div><div class="label">전담 인력 대비 99%+ 절감</div></div>
         <div class="value-box"><div class="icon">&#127919;</div><div class="val">5개</div><div class="label">주간 컨셉 시드 생성</div></div>
@@ -881,13 +881,28 @@ code {
         </tbody>
       </table>
 
-      <h4>실제 보고서 예시 (2026년 4월 첫 실행)</h4>
+      <h4>실제 보고서 예시 (2026년 4월, 플랫폼 중립 분석)</h4>
       <blockquote>
         <strong>TL;DR</strong><br>
-        1. 모바일 택티컬 슈터가 SEA/MENA/LATAM 전역을 지배 &mdash; Garena Delta Force(평점 4.82), Rainbow Six Mobile 등 강세<br>
-        2. PvE Co-op &middot; MENA 전용 &middot; 경량 Extraction 등 <strong>7개 시장 공백</strong> 포착<br>
-        3. 최우선 컨셉 "BREACH SQUAD"(Co-op PvE 택티컬) 종합 <strong>8.7/10</strong>
+        1. 택티컬 슈터가 PC(CS2, R6 Siege)와 모바일(Standoff 2, R6 Mobile) 양쪽에서 강세<br>
+        2. Co-op PvE, MENA 전용, 인도 경량, PC-모바일 크로스 등 다양한 시장 공백 포착<br>
+        3. 최우선 컨셉 "BreachPoint"(Co-op 택티컬, 종합 <strong>8.67점</strong>) &mdash; AI가 시장 데이터 기반으로 플랫폼 추천
       </blockquote>
+
+      <h4>AI가 생성한 컨셉과 플랫폼 추천</h4>
+      <table>
+        <thead><tr><th>컨셉</th><th>AI 추천 플랫폼</th><th>추천 근거</th></tr></thead>
+        <tbody>
+          <tr><td><strong>BreachPoint</strong></td><td>Mobile</td><td>SEA/LATAM Co-op PvE 공백, 모바일 보급률</td></tr>
+          <tr><td><strong>SandStorm</strong></td><td>Mobile (Android 우선)</td><td>MENA 시장 특성, 저사양 기기 중심</td></tr>
+          <tr><td><strong>CrossFire Lite</strong></td><td>Android 전용</td><td>인도 극저사양 기기 환경</td></tr>
+          <tr><td><strong>TactOps Bridge</strong></td><td><strong>PC + Mobile 크로스</strong></td><td>크로스플레이 시장 공백, 높은 차별화</td></tr>
+          <tr><td><strong>VaultRun</strong></td><td>Mobile</td><td>SEA/LATAM Extraction 슈터 공백</td></tr>
+        </tbody>
+      </table>
+      <div class="card card-accent">
+        <strong>핵심 포인트:</strong> 시스템이 플랫폼을 미리 정하지 않습니다. 시장 데이터를 분석한 후, 각 컨셉에 최적인 플랫폼을 AI가 근거와 함께 추천합니다.
+      </div>
     </section>
 
     <!-- Section 3 -->
@@ -896,7 +911,7 @@ code {
 
       <h3>3.1 7단계 파이프라인</h3>
       <div class="pipeline">
-        <div class="pipe-step"><span class="pipe-num">Step 1</span><span class="pipe-name">수집</span><span class="pipe-desc">5개 소스에서 시그널 수집</span><span class="pipe-time">~4분</span></div>
+        <div class="pipe-step"><span class="pipe-num">Step 1</span><span class="pipe-name">수집</span><span class="pipe-desc">5개 소스(PC+모바일+웹)에서 시그널 수집</span><span class="pipe-time">~4분</span></div>
         <div class="pipe-arrow">&darr;</div>
         <div class="pipe-step"><span class="pipe-num">Step 1.5</span><span class="pipe-name">검증</span><span class="pipe-desc">낮은 신뢰도 시그널 팩트체크</span><span class="pipe-time">&lt;1초</span></div>
         <div class="pipe-arrow">&darr;</div>
@@ -915,7 +930,7 @@ code {
       <table>
         <thead><tr><th>소스</th><th>수집 대상</th><th>지역</th><th>주간 시그널</th></tr></thead>
         <tbody>
-          <tr><td><strong>Steam</strong></td><td>PC 슈터 신작, 인기작, CCU</td><td>글로벌</td><td>~58건</td></tr>
+          <tr><td><strong>Steam</strong></td><td>PC 슈터 신작, 인기작, CCU, 리뷰 센티먼트</td><td>글로벌</td><td>~60건</td></tr>
           <tr><td><strong>Google Play</strong></td><td>모바일 슈터 순위, 리뷰</td><td>TH, ID, SA, BR, MX, IN</td><td>~72건</td></tr>
           <tr><td><strong>App Store</strong></td><td>iOS 슈터 평점, 신작</td><td>TH, ID, SA, BR, MX, IN</td><td>~72건</td></tr>
           <tr><td><strong>YouTube</strong></td><td>슈터 관련 영상, 커뮤니티 반응</td><td>글로벌</td><td>~20건</td></tr>
@@ -1185,9 +1200,9 @@ code {
         <tbody>
           <tr><td>프로젝트명</td><td><strong>Project ARGUS</strong> (Automated Research &amp; Game-concept Utility System)</td></tr>
           <tr><td>조직</td><td>KRAFTON RisingWings Studio</td></tr>
-          <tr><td>대상 프로젝트</td><td>AEGIS (5v5 tactical mobile shooter)</td></tr>
-          <tr><td>타겟 지역</td><td>SEA, MENA, LATAM</td></tr>
-          <tr><td>타겟 플랫폼</td><td>Mobile</td></tr>
+          <tr><td>대상 프로젝트</td><td>AEGIS (5v5 tactical shooter)</td></tr>
+          <tr><td>분석 지역</td><td>SEA, MENA, LATAM, NA, EU, KR, JP (글로벌)</td></tr>
+          <tr><td>타겟 플랫폼</td><td>Cross-platform (시장 데이터 기반 AI 추천)</td></tr>
           <tr><td>개발 기간</td><td>2026년 4월</td></tr>
           <tr><td>현재 상태</td><td><span class="badge badge-green">Phase 1 완료, 자동 운영 중</span></td></tr>
         </tbody>
